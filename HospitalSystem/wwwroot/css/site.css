@@ -1,0 +1,196 @@
+
+
+:root {
+    --primary: #0d6efd;
+    --primary-dark: #0a4fc4;
+    --accent: #14b8a6;
+    --bg-soft: #f4f7fb;
+    --text-dark: #1f2937;
+}
+
+body {
+    font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-soft);
+    color: var(--text-dark);
+    background-image: url('/images/cover1.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+
+/* Navbar */
+.app-navbar {
+    background: linear-gradient(90deg, var(--primary-dark), var(--primary));
+}
+
+    .app-navbar .navbar-brand {
+        font-weight: 700;
+        letter-spacing: 0.3px;
+    }
+
+    .app-navbar .nav-link {
+        font-weight: 500;
+        color: rgba(255, 255, 255, 0.9) !important;
+        padding: 0.5rem 1rem;
+        border-radius: 6px;
+        transition: background 0.2s ease;
+    }
+   .app-navbar .nav-link:hover {
+            background: rgba(255, 255, 255, 0.15);
+        }
+
+/* Hero */
+.hero-section {
+    background: linear-gradient(rgba(10, 79, 196, 0.75), rgba(20, 184, 166, 0.75)), url('/images/cover1.jpg'); 
+        background-size: cover;
+    background-position: center;
+}
+
+.min-vh-hero {
+    min-height: 320px;
+}
+
+.hero-badge {
+    color: #d7f5ef;
+    letter-spacing: 1px;
+    font-size: 0.85rem;
+}
+
+.hero-subtext {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.hero-icon {
+    font-size: 14rem;
+    color: rgba(255, 255, 255, 0.15);
+}
+
+/* Feature cards */
+.feature-card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+    .feature-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+    }
+
+.feature-icon {
+    font-size: 2.2rem;
+    color: var(--primary);
+}
+
+/* Page header */
+.page-header {
+    background: #fff;
+    border-bottom: 1px solid #e9edf3;
+}
+/* Filter card */
+.filter-card {
+    background: #fff;
+    border-radius: 14px;
+}
+
+/* Doctor cards */
+.doctor-card {
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+    .doctor-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 24px rgba(15, 23, 42, 0.1) !important;
+    }
+
+.doctor-img-wrap {
+    background: linear-gradient(135deg, #eef4ff, #e6fbf7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem 0;
+}
+
+.doctor-img {
+    width: 110px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #fff;
+    box-shadow: 0 4px 10px rgba(15, 23, 42, 0.12);
+}
+
+.doctor-thumb {
+    width: 64px;
+    height: 64px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #fff;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.1);
+}
+
+.specialization-badge {
+    background-color: #e7f1ff;
+    color: var(--primary-dark);
+    font-weight: 500;
+    padding: 0.4em 0.8em;
+    border-radius: 20px;
+}
+
+/* Booking card */
+.booking-card {
+    background: #fff;
+    border-radius: 18px;
+}
+
+/* Appointments table */
+.appointments-table-wrap {
+    background: #fff;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+    .appointments-table-wrap thead {
+        background: var(--bg-soft);
+    }
+
+    .appointments-table-wrap th {
+        font-weight: 600;
+        color: #475569;
+        border-bottom: 2px solid #e9edf3;
+    }
+
+/* Buttons */
+.btn-primary {
+    background-color: var(--primary);
+    border-color: var(--primary);
+}
+
+    .btn-primary:hover {
+        background-color: var(--primary-dark);
+        border-color: var(--primary-dark);
+    }
+
+/* Pagination */
+.pagination .page-link {
+    color: var(--primary-dark);
+}
+
+.pagination .page-item.active .page-link {
+    background-color: var(--primary);
+    border-color: var(--primary);
+}
+
+/* Footer */
+.app-footer {
+    background: #fff;
+    border-top: 1px solid #e9edf3;
+    color: #6b7280;
+}

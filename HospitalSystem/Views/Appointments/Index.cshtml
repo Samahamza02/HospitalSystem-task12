@@ -1,0 +1,48 @@
+﻿@model List<Appointment>
+@{
+    ViewData["Title"] = "Appointments";
+}
+
+
+
+<div class="container pb-5">
+    @if (!Model.Any())
+    {
+        <div class="text-center py-5">
+            <i class="bi bi-calendar-x text-muted" style="font-size: 2.5rem;"></i>
+            <p class="text-muted mt-3">No appointments booked yet.</p>
+            <a asp-controller="Doctors" asp-action="Index" class="btn btn-primary mt-2">
+                <i class="bi bi-calendar-plus me-1"></i>Make an Appointment
+            </a>
+        </div>
+    }
+    else
+    {
+        <div class="table-responsive appointments-table-wrap shadow-sm">
+            <table class="table table-hover align-middle mb-0">
+                <thead>
+                    <tr>
+                        <th>Patient Name</th>
+                        <th>Doctor Name</th>
+                        <th>Specialization</th>
+                        <th>Date</th>
+                        <th>Time</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var appt in Model)
+                    {
+                        <tr>
+                            <td class="fw-semibold">@appt.PatientName</td>
+                            <td>@(appt.doctor?.Name ?? "-")</td>
+                            <td><span class="badge specialization-badge">@(appt.doctor?.Specialization ?? "-")</span></td>
+                            <td>@appt.AppointmentDate.ToString("dd MMM yyyy")</td>
+                            <td>@DateTime.Today.Add(appt.AppointmentTime).ToString("hh:mm tt")</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+</div>
+
